@@ -2,6 +2,7 @@
 import { ref } from "vue";
 import Lesson01WhatIsVueJs from "./components/Lesson01WhatisVuejs.vue";
 import Lesson02HowdoesVuedifferfromReactandAngular from "./components/Lesson02HowdoesVuedifferfromReactandAngular.vue";
+import Lesson03WhatisaVueinstanceandhowtocreateone from "./components/Lesson03WhatisaVueinstanceandhowtocreateone.vue";
 
 const lessons = [
   { id: 1, title: "What is Vue.js?", component: Lesson01WhatIsVueJs },
@@ -9,6 +10,11 @@ const lessons = [
     id: 2,
     title: "How does Vue differ from React and Angular?",
     component: Lesson02HowdoesVuedifferfromReactandAngular,
+  },
+  {
+    id: 3,
+    title: "What is a Vue Instance and how do you create one?",
+    component: Lesson03WhatisaVueinstanceandhowtocreateone,
   },
 ];
 
