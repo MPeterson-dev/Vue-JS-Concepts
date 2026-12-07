@@ -1,7 +1,7 @@
 <script setup>
-import WhatisVuejs from "./components/WhatisVuejs.vue";
+import Lesson01WhatisVuejs from "./components/Lesson01WhatisVuejs.vue";
 </script>
 
 <template>
-  <WhatisVuejs />
+  <Lesson01WhatisVuejs />
 </template>
