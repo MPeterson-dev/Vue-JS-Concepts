@@ -12,7 +12,6 @@ function buy() {
   }
 }
 </script>
-
 <template>
   <section>
     <figure>
@@ -22,19 +21,19 @@ function buy() {
     <figure>
       <img class="hero" :src="hero" alt="Vue.js Hero Image" />
     </figure>
-    <h3>
+    <p>
       Vue.js is a JavaScript framework for building user interfaces. You build
       the UI from reusable components, use templates to describe what should
       appear, and rely on reactivity to update the page when your data changes.
       Vue.js is called a progressive framework because you can use it for a
       single part of a page or build an entire frontend with it.
-    </h3>
+    </p>
     <figure>
       <img :src="reactivevalue" alt="Vue.js script code" />
-      <h4>
+      <p>
         What to notice: ref(3) gives Vue a reactive value to track. In
         JavaScript, you read and change that value through stock.value.
-      </h4>
+      </p>
     </figure>
     <figure>
       <img :src="vifvelsecodeblock" alt="Vue.js Code Example" />
