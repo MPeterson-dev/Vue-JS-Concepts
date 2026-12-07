@@ -39,7 +39,6 @@ function buy() {
       <img :src="vifvelsecodeblock" alt="Vue.js Code Example" />
       <section class="code-notes">
         <h3>What the code does</h3>
-
         <dl>
           <dt>
             <code v-pre>{{ stock }}</code>
